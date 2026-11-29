@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "category": "Civil Engineering",
+    "question": "What are the main ingredients of concrete?",
+    "reference": "Concrete contains cement water and aggregates",
+    "keywords": ["cement", "water", "aggregates"],
+    "response": "Concrete contains cement water and aggregates",
+    "max_words": 30
+  },
+  {
+    "id": 2,
+    "category": "Python Programming",
+    "question": "What is a Python list?",
+    "reference": "A list is an ordered mutable collection of elements",
+    "keywords": ["ordered", "mutable", "collection"],
+    "response": "A list is an ordered mutable collection of elements",
+    "max_words": 30
+  },
+  {
+    "id": 3,
+    "category": "Artificial Intelligence",
+    "question": "What is machine learning?",
+    "reference": "Machine learning enables computers to learn patterns from data",
+    "keywords": ["learn", "patterns", "data"],
+    "response": "Machine learning enables computers to learn patterns from data",
+    "max_words": 30
+  },
+  {
+    "id": 4,
+    "category": "Structural Engineering",
+    "question": "What is the maximum bending moment of a simply supported beam under full-span UDL?",
+    "reference": "The maximum bending moment is wL squared divided by eight",
+    "keywords": ["wL", "squared", "eight"],
+    "response": "The maximum bending moment is wL squared divided by eight",
+    "max_words": 30
+  },
+  {
+    "id": 5,
+    "category": "Database Management",
+    "question": "What is a primary key?",
+    "reference": "A primary key uniquely identifies each record in a table",
+    "keywords": ["uniquely", "record", "table"],
+    "response": "A primary key uniquely identifies each record in a table",
+    "max_words": 30
+  },
+  {
+    "id": 6,
+    "category": "Incorrect Response",
+    "question": "What is the capital of India?",
+    "reference": "New Delhi is the capital of India",
+    "keywords": ["New Delhi"],
+    "response": "Mumbai is the capital of India",
+    "max_words": 20
+  },
+  {
+    "id": 7,
+    "category": "Incomplete Response",
+    "question": "What are the main ingredients of concrete?",
+    "reference": "Concrete contains cement water and aggregates",
+    "keywords": ["cement", "water", "aggregates"],
+    "response": "Concrete contains cement",
+    "max_words": 30
+  },
+  {
+    "id": 8,
+    "category": "Instruction Following",
+    "question": "Define Python in five words or fewer",
+    "reference": "Python is a programming language",
+    "keywords": ["programming", "language"],
+    "response": "Python is a popular high level general purpose programming language",
+    "max_words": 5
+  },
+  {
+    "id": 9,
+    "category": "Empty Response",
+    "question": "What is artificial intelligence?",
+    "reference": "Artificial intelligence enables machines to perform intelligent tasks",
+    "keywords": ["machines", "intelligent", "tasks"],
+    "response": "",
+    "max_words": 30
+  },
+  {
+    "id": 10,
+    "category": "Factual Contradiction",
+    "question": "Does concrete contain cement?",
+    "reference": "Concrete contains cement",
+    "keywords": ["concrete", "cement"],
+    "response": "Concrete never contains cement",
+    "max_words": 20
+  }
+]
